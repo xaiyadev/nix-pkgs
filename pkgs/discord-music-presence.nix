@@ -14,10 +14,15 @@ let
     hash = "sha256-M7oDxVevspA3SGuHktS8ChQAYopgIqypiVlzyE4uyqI=";
   };
 
+  icon = fetchurl {
+    url = "https://raw.githubusercontent.com/music-presence/icons/refs/heads/master/dist/logo-app-circle.png";
+    hash = "sha256-ZQMN145GiTiFAYcVVSgaOLP3xSHokf3N0kFI+jf/2Zk=";
+  };
+
   desktopItem = makeDesktopItem {
     name = pname;
     exec = pname;
-    # icon
+    icon = icon;
     desktopName = pname;
     genericName = "Discord Music Presence";
     categories = [ "Application" ];
