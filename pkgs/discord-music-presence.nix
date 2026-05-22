@@ -2,25 +2,22 @@
   lib,
   fetchurl,
   stdenv,
-  autoPatchelfHook,
+
+  xkeyboard_config,
 
   wayland,
   libGL,
 
-  zlib,
-  fontconfig,
-  freetype,
-
-  krb5,
-  e2fsprogs,
-
-  libgpg-error,
-
   openssl,
   cacert,
 
+  fontconfig,
+  freetype,
+  libgpg-error,
+  e2fsprogs,
+
+  autoPatchelfHook,
   makeWrapper,
-  xkeyboard_config
 }:
 
 stdenv.mkDerivation rec {
