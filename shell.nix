@@ -3,7 +3,7 @@
   callPackage,
 }:
 let
-  defaultPackage = callPackage ./pkgs/discord-music-presence.nix { };
+  defaultPackage = callPackage ./pkgs/ctrlem.nix { };
 in
 mkShell {
   inputsFrom = [ defaultPackage ];

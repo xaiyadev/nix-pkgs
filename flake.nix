@@ -20,7 +20,7 @@
           );
     in {
       packages = forAllSystems (pkgs: {
-        discord-music-presence = pkgs.callPackage ./pkgs/discord-music-presence.nix { };
+        ctrlem = pkgs.callPackage ./pkgs/ctrlem.nix { };
       });
 
       devShells = forAllSystems (pkgs: {
