@@ -1,12 +1,11 @@
 {
   mkShell,
-  callPackage,
+  patchelf,
+  nix-index,
 }:
-let
-  defaultPackage = callPackage ./pkgs/ctrlem.nix { };
-in
 mkShell {
-  inputsFrom = [ defaultPackage ];
-
-  packages = [ ];
+  packages = [
+    patchelf
+    nix-index
+  ];
 }

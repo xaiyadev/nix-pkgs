@@ -21,6 +21,7 @@
     in {
       packages = forAllSystems (pkgs: {
         ctrlem = pkgs.callPackage ./pkgs/ctrlem.nix { };
+        drop-app = pkgs.callPackage ./pkgs/drop-app.nix { };
       });
 
       devShells = forAllSystems (pkgs: {
